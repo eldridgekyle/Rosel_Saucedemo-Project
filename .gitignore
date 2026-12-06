@@ -1,0 +1,17 @@
+# Python cache and virtual environments
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.venv/
+**/venv/
+**/env/
+
+# Generated reports and failure screenshots
+SOURCE_CODE/Rosel_Saucedemo_Automation_Project/reports/test_report.html
+SOURCE_CODE/Rosel_Saucedemo_Automation_Project/screenshots/*.png
+SCREENSHOTS/*.png
+
+# Editor and operating system files
+.DS_Store
+.idea/
+.vscode/

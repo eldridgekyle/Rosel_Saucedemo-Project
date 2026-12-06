@@ -23,6 +23,10 @@ class CheckoutPage(BasePage):
         """Submit the checkout form and continue to the overview."""
         self.click(self.CONTINUE_BUTTON)
 
+    def cancel(self):
+        """Leave the checkout form and return to inventory."""
+        self.click(self.CANCEL_BUTTON)
+
     def get_error_message(self):
         """Return the form error shown when checkout information is missing."""
         return self.get_text(self.ERROR_MESSAGE)

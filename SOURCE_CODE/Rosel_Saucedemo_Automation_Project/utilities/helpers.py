@@ -10,7 +10,7 @@ SCREENSHOTS_FOLDER = PROJECT_FOLDER / "screenshots"
 
 
 def save_screenshot(driver, test_name):
-    """Save a browser screenshot with the test name and current time."""
+    """Save a uniquely named screenshot with the test name and current time."""
     SCREENSHOTS_FOLDER.mkdir(parents=True, exist_ok=True)
 
     safe_test_name = re.sub(r"[^A-Za-z0-9_-]", "_", test_name)
