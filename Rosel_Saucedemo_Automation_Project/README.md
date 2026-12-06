@@ -10,7 +10,7 @@ A beginner-friendly browser testing project for [SauceDemo](https://www.saucedem
 
 ## Install
 
-Open a terminal in the SauceDemo_Automation_Project folder, then create and activate a virtual environment.
+Open a terminal in the Rosel_Saucedemo_Automation_Project folder, then create and activate a virtual environment.
 
 On macOS or Linux:
 
